@@ -1,4 +1,4 @@
-<h1>Hey, I'm Chiwbacca, current president of APUBCC <img src="./apubcc-logo.png" alt="APUBCC logo" height="40" align="center" /></h1>
+<h1>Hey, I'm Chiwbacca, current president of APUBCC <img src="./apubcc-logo.png" alt="APUBCC logo" height="40" align="top" /></h1>
 
 I build things onchain and off — mostly around Web3 security, digital trust, and apps people can actually use.
 
